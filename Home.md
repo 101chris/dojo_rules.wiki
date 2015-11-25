@@ -9,4 +9,4 @@ Check out our [preferred rules](rules)!
 
 https://github.com/deadlyvipers
 
-(https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
